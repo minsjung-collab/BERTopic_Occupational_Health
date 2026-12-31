@@ -1,6 +1,6 @@
 # BERTopic analysis of occupational health research, 2016–2025
 
-Data, model, and code for the manuscript **"Weighing occupational health research against the WHO/ILO work-related burden of disease: a topic-modeling analysis of four major occupational health journals, 2016–2025"** (Minsoo Jung, Dongduk Women's University).
+Data, model, and code for the manuscript **"Research attention in four occupational health journals does not mirror the global work-related burden of disease, 2016–2025"** (revised version; submitted title: "Weighing occupational health research against the WHO/ILO work-related burden of disease: a topic-modeling analysis of four major occupational health journals, 2016–2025") (Minsoo Jung, Dongduk Women's University).
 
 The study applies BERTopic to 3190 PubMed-indexed publications from *Occupational and Environmental Medicine*, *Scandinavian Journal of Work, Environment & Health*, *Journal of Occupational Health*, and *Occupational Medicine* (2016–2025). It groups the 53 substantive topics into seven thematic domains and maps them to international occupational health reference frameworks: the WHO/ILO Joint Estimates of the work-related burden of disease (2016), SDG target 8.8, and the ILO Global Strategy on Occupational Safety and Health 2024–2030.
 
@@ -20,6 +20,22 @@ The study applies BERTopic to 3190 PubMed-indexed publications from *Occupationa
 | `scripts/keyword_benchmarks.py` | Keyword dictionaries (requires the abstract text; see below) |
 | `scripts/original/temporal_analysis_original.py` | Original analysis script that produced the baseline outputs (Windows paths) |
 | `outputs/` | Result files (JSON) and figures produced by the scripts |
+
+## Revision 1 (December 2026)
+
+The revision responds to peer review and adds the following. Results of the revised manuscript are reproduced by `revision_r1/revision_r1_analysis.ipynb`, which records every analysis cell of the revision with its outputs (paths were shortened for the repository; `private/` stands for the corpus workbook with abstract text, which is not redistributed).
+
+| Path | Description |
+|---|---|
+| `scripts/original/occupational_health_pubmed_bertopic_2016_2025.py` | Original BERTopic fitting script (August 2026), recovered during revision; local paths replaced. Settings: all-MiniLM-L6-v2; UMAP 15 neighbours, 5 components, min_dist 0, cosine, seed 42; HDBSCAN min_cluster_size 15, min_samples 5, eom. Embedded text = title + abstract (author keywords were not embedded). |
+| `docs/search_strategy.md` | Logged PubMed query, stepwise counts by journal (Figure 1), and the journal-selectivity searches (Supplementary Table S15) |
+| `data/mesh_flags.csv` | Article-level Medical Subject Headings flags for the WHO/ILO pairs (rules in Supplementary Table S12) |
+| `data/refit_topic_assignments.csv` | Topic assignments from 31 stability refits (11 seeds, 14 clustering settings, 6 full-text embeddings) |
+| `data/topic_domain_indicator_crosswalk.csv` | Updated: Topic 40 (shift work) removed from the long-working-hours broad mapping |
+| `revision_r1/tables/` | Result tables of the revision (robustness matrix with bootstrap intervals, refits, rule-based mapping, MeSH validation, trends, selectivity, and others) |
+| `revision_r1/figures/` | Figures 1–3 of the revised manuscript |
+
+Some file names from the submitted version still use "benchmark"; the manuscript now uses "reference framework".
 
 ## Reproducing the results
 

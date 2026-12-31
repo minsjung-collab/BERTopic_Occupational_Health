@@ -1,0 +1,4 @@
+strategy,reassigned,inj,lwh,erg,resp,noise,carc,DI,mapped
+published (outliers excluded),0,0.52,0.0,2.26,2.29,0.43,2.3,45.4,723
+"reassigned, c-tf-idf",639,0.61,0.0,2.07,2.29,0.39,2.32,43.1,818
+"reassigned, embeddings",639,0.63,0.0,2.12,2.21,0.39,2.29,42.4,816

@@ -1,0 +1,8 @@
+specification,inj,lwh,resp,carc
+"A Topic, primary (submitted)",1.21,0.0,1.98,1.68
+"B Topic, broad (T40 removed)",0.91,0.0,1.73,2.48
+C Keyword dictionary,1.75,0.1,1.18,2.06
+D Strict: primary topic ∩ keyword,1.39,0.0,1.72,1.89
+E MeSH indexing,2.19,0.0,1.28,1.63
+"F Rule-based topics (keyword, ≥30%)",1.12,0.0,1.62,2.39
+"G Rule-based topics (MeSH, ≥30%)",1.4,0.0,2.03,1.37

@@ -1,0 +1,9 @@
+Analysis,Association,chi2,df,P,V,V_bias_corrected,bootstrap_95_interval_corrected_V
+Substantive publications (n = 2551),Domain × period,131.91,12,2.5540515888294393e-22,0.161,0.153,0.140–0.179
+Substantive publications (n = 2551),Domain × journal,557.95,18,6.532821536043695e-107,0.27,0.266,0.247–0.292
+Outliers added as an eighth category (n = 3190),Domain × period,132.11,14,2.6003518343342393e-21,0.144,0.136,0.125–0.161
+Outliers added as an eighth category (n = 3190),Domain × journal,568.45,21,6.816147289487959e-107,0.244,0.239,0.222–0.265
+Excluding Infectious Diseases and Pandemic Health (n = 2319),Domain × period,7.83,10,0.6458563176317595,0.041,0.0,0.000–0.072
+Excluding Infectious Diseases and Pandemic Health (n = 2319),Domain × journal,530.98,15,1.562280953967447e-103,0.276,0.273,0.251–0.300
+Outlier proportion,By period,0.41,2,0.8158329484716944,0.011,,
+Outlier proportion,By journal,10.95,3,0.012020906019161186,0.059,,
